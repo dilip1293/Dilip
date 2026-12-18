@@ -1,0 +1,444 @@
+<title>LAWCET 90-day plan</title>
+<meta name="claude:search" content="A 90-day study plan for the LAWCET law entrance exam with a full day-by-day timetable, Day 1 notes on the making of the Indian Constitution and the Preamble, a 25-question practice test with a separate answer key, and a progress tracker for scores and weak areas. Works like a study planner and quiz workbook.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#101828,#e9edf7);--mute:light-dark(#4a5568,#a7b0c6);--band:#0b1f4b;--bandink:#ffffff;--acc:light-dark(#c40f54,#ff4f8f);--panel:light-dark(#f3f5fa,#0f1b3d);--line:light-dark(#d9deea,#24325c);--ok:light-dark(#0a7a43,#4fd18b);--bad:light-dark(#c40f54,#ff6b9d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;margin:0;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:700}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin-top:.2em}
+h3{font-size:20px;font-weight:700;margin-top:1.4em}
+p,li{max-width:70ch}
+a{color:var(--acc)}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:var(--band);color:var(--bandink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.hero p{color:#d3dbf0}
+.hero .acc{color:#ff7fae}
+.phases{display:flex;gap:4px;margin:28px 0 10px;height:84px}
+.ph{border-radius:6px;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;font-size:14px;line-height:1.25;overflow:hidden}
+.ph b{font-family:"Red Hat Display";font-size:16px}
+.p1{background:#2a4a9a;flex:60}.p2{background:#4166c7;flex:15}.p3{background:#e0115f;flex:14}.p4{background:#fff;color:#0b1f4b;flex:3;min-width:44px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:16px;margin-top:24px;border-top:1px solid #33467a;padding-top:20px}
+.facts div{font-size:14px;color:#c4cde6}
+.facts strong{display:block;font-family:"Red Hat Display";font-size:30px;color:#fff;line-height:1.1}
+.note{border-left:4px solid var(--acc);background:var(--panel);padding:12px 16px;border-radius:0 6px 6px 0;margin:16px 0;max-width:80ch}
+.hero .note{background:#13296a;color:#e5eaf7}
+nav.scroll{display:flex;gap:8px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav.scroll a{flex:none;text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:999px;background:var(--panel);font-weight:500;font-size:15px}
+nav.scroll a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+html{scroll-padding-top:72px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font-family:"Red Hat Display";background:var(--panel);position:sticky;top:0}
+tr.wk td{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+tr.ms td{background:color-mix(in srgb,var(--acc) 16%,transparent);font-weight:500}
+tr.today td{outline:2px solid var(--acc);outline-offset:-2px}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--acc);color:#fff;margin-left:4px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+button,.btn{font:inherit;font-weight:700;min-height:44px;padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button.on,button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px 40px}
+.card{background:var(--panel);border-radius:10px;padding:18px 20px}
+.card h3{margin-top:0}
+dl{margin:0}dt{font-weight:700;margin-top:10px}dd{margin:2px 0 0}
+blockquote{margin:16px 0;padding:18px 22px;background:var(--band);color:#fff;border-radius:10px;font-size:17px;max-width:80ch}
+blockquote b{color:#ff9dc2}
+.src{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+.src div{padding:8px 6px;border-bottom:1px solid var(--line)}
+.src div:nth-child(odd){font-weight:700}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;padding:0;list-style:none}
+.steps li{background:var(--panel);padding:8px 14px;border-radius:999px;font-weight:500;font-size:15px}
+.steps li span{color:var(--acc);font-weight:700;margin-right:6px}
+.timeline{list-style:none;padding:0;margin:12px 0;border-left:3px solid var(--acc)}
+.timeline li{padding:6px 0 10px 18px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-8px;top:13px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.timeline b{display:block;font-family:"Red Hat Display"}
+ol.q{padding-left:0;list-style:none;counter-reset:q;max-width:none}
+ol.q>li{counter-increment:q;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 14px;max-width:860px}
+ol.q>li>p{margin:0 0 10px;font-weight:500}
+ol.q>li>p::before{content:"Q" counter(q) ". ";font-weight:700;color:var(--acc)}
+.kind{font-size:12.5px;color:var(--mute);font-weight:700;margin-left:6px}
+.opts{display:grid;gap:6px}
+.opts label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:8px;background:var(--panel);cursor:pointer;min-height:44px}
+.opts input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--acc)}
+.opts label.right{background:color-mix(in srgb,var(--ok) 20%,var(--panel));font-weight:700}
+.opts label.wrong{background:color-mix(in srgb,var(--bad) 20%,var(--panel));text-decoration:line-through}
+.result{background:var(--bg);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.score{font-family:"Red Hat Display";font-size:28px;font-weight:700}
+details{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;max-width:900px}
+summary{cursor:pointer;padding:14px 18px;font-weight:700;min-height:44px}
+.key{padding:0 18px 12px}
+.key p{margin:6px 0 12px}
+.key b.a{color:var(--acc)}
+.trk input,.trk select{font:inherit;font-size:16px;min-height:40px;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+.trk td{vertical-align:middle}
+.status{font-size:14px;color:var(--mute);margin:8px 0}
+.mute{color:var(--mute)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--mute)}.stack td:empty{display:none}.ph span{display:none}.phases{height:64px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<header class="band hero">
+<div class="wrap">
+<h1>LAWCET in 90 days</h1>
+<p style="font-size:18px">Beginner track for the 3-year LL.B. entrance. Day 1 is <b class="acc">Friday 18 December 2026</b>; Day 90 is Wednesday 17 March 2027. Today you study the making of the Constitution and the Preamble.</p>
+<div class="phases" aria-label="Plan phases">
+<div class="ph p1"><b>Days 1–60</b><span>Learn every concept</span></div>
+<div class="ph p2"><b>61–75</b><span>Revise</span></div>
+<div class="ph p3"><b>76–89</b><span>Mocks</span></div>
+<div class="ph p4"><b>90</b></div>
+</div>
+<div class="facts">
+<div><strong>120</strong>questions in 90 minutes, 1 mark each</div>
+<div><strong>60</strong>Aptitude for the Study of Law</div>
+<div><strong>30 + 30</strong>GK &amp; Mental Ability, Current Affairs</div>
+<div><strong>2 h / 4 h</strong>weekday / weekend study time (assumed)</div>
+</div>
+<p class="note">Your scheduled prompt left the subject, level, hours and exam date blank, so this plan assumes AP LAWCET (3-year LL.B.), beginner level, 2 hours on weekdays, 4 hours at weekends, and no fixed exam date. The paper pattern above is the one used in recent years. <b>Check the pattern, syllabus and dates against the latest official LAWCET notification.</b> LAWCET is usually held in May or June, so this plan ends with time to spare.</p>
+</div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+<a href="#timetable">Timetable</a><a href="#day1">Day 1 notes</a><a href="#test">Day 1 test</a><a href="#key">Answer key</a><a href="#tracker">Tracker</a><a href="#method">Daily method</a>
+</nav>
+
+<section class="band" id="method">
+<div class="wrap">
+<h2>Same five steps every day</h2>
+<ul class="steps"><li><span>1</span>Learn the topic</li><li><span>2</span>Review worked examples</li><li><span>3</span>Revise the key points</li><li><span>4</span>Take the 25 questions</li><li><span>5</span>Log score and weak areas</li></ul>
+<div class="grid2">
+<div><h3>Every 7th day</h3><p>A weekly revision summary, then a 50-question cumulative test on that week's topics. Sort each topic into <b>Strong</b> (80% or more), <b>Needs Revision</b> (60–79%) or <b>Weak</b> (under 60%). Weak topics get a 30-minute slot in the next week.</p></div>
+<div><h3>Milestone exams</h3><p>Day 30: monthly exam on Days 1–29. Day 60: cumulative exam on Days 1–59. Day 75: comprehensive revision exam. Days 76–89: a timed 120-question mock each day. Day 90: final readiness check. Milestone exams and mocks use the real format: 120 questions in 90 minutes.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="timetable" style="padding-top:0">
+<div class="wrap">
+<h2>The 90-day timetable</h2>
+<p class="mute">Pink rows are weekly reviews, darker rows are milestone exams, and the outlined row is today.</p>
+<div class="filters" role="group" aria-label="Filter timetable">
+<button type="button" class="on" data-f="all">All 90 days</button><button type="button" data-f="1">Learn 1–60</button><button type="button" data-f="2">Revise 61–75</button><button type="button" data-f="3">Mocks 76–90</button>
+</div>
+<div class="scroll"><table class="stack" id="tt"><thead><tr><th>Day</th><th>Topic</th><th>Learning objective</th><th>Study activities</th><th>Daily revision</th><th>25-question test</th><th>Expected study time</th></tr></thead><tbody></tbody></table></div>
+<p class="note">Days 43–48 cover current affairs from roughly the 12–18 months before the exam. Use one reliable daily newspaper and a monthly compilation, and recheck these days when the official notification states its cut-off period. Criminal law follows the BNS, BNSS and BSA, which replaced the IPC, CrPC and Evidence Act on 1 July 2024. Expect questions that ask for the old and new section numbers.</p>
+</div>
+</section>
+
+<section class="band" id="day1" style="background:var(--panel)">
+<div class="wrap">
+<h2>Day 1: Making of the Constitution, the Preamble and its salient features</h2>
+<p><b>Time:</b> 2 hours (a Friday). Notes 50 min, examples 15 min, revision 15 min, test 30 min, logging 10 min.</p>
+<div class="grid2">
+<div class="card"><h3>Learning objectives</h3><ul>
+<li>Recall the key dates and people of the Constituent Assembly.</li>
+<li>Name the main sources of the Indian Constitution.</li>
+<li>Explain each word of the Preamble and the 42nd Amendment change.</li>
+<li>Apply Berubari, Kesavananda Bharati and LIC (1995) to fact situations.</li>
+<li>List the salient features of the Constitution.</li></ul></div>
+<div class="card"><h3>Why it matters</h3><p>Constitution questions appear every year in the Aptitude for the Study of Law section, and the Preamble is the base for later topics: Fundamental Rights, the basic structure and amendments. Today's dates and case names return on Days 7, 12, 30 and 61.</p></div>
+</div>
+
+<h3>1. The Constituent Assembly</h3>
+<p>The Assembly was set up in 1946 under the <b>Cabinet Mission Plan</b>. Its members were elected indirectly by the provincial legislative assemblies, and the princely states nominated their own. It had 389 seats, which fell to 299 after Partition. It held its first session before Independence and became the dominion's first Parliament after 15 August 1947.</p>
+<ol class="timeline">
+<li><b>9 December 1946</b>First meeting. Dr Sachchidananda Sinha was temporary (pro-tem) president, as the oldest member.</li>
+<li><b>11 December 1946</b>Dr Rajendra Prasad elected permanent president. H.C. Mukherjee and V.T. Krishnamachari later served as vice-presidents.</li>
+<li><b>13 December 1946</b>Jawaharlal Nehru moved the <b>Objectives Resolution</b>, which later became the Preamble. It was adopted on 22 January 1947.</li>
+<li><b>22 July 1947</b>National flag adopted.</li>
+<li><b>29 August 1947</b>Drafting Committee set up, chaired by <b>Dr B.R. Ambedkar</b>, with 7 members in all.</li>
+<li><b>26 November 1949</b>Constitution <b>adopted</b>, now marked as Constitution Day (Samvidhan Divas) since 2015. Citizenship, elections, the provisional Parliament and some temporary provisions took effect that day (Art. 394).</li>
+<li><b>24 January 1950</b>Last session. The national anthem and national song were adopted, and Rajendra Prasad was elected first President.</li>
+<li><b>26 January 1950</b>Constitution <b>came into force</b>. This date was chosen because the Congress declared Purna Swaraj on 26 January 1930.</li></ol>
+<dl>
+<dt>Constitutional Adviser</dt><dd>Sir B.N. Rau prepared the first draft.</dd>
+<dt>Time taken</dt><dd>2 years, 11 months and 18 days over 11 sessions.</dd>
+<dt>Original size</dt><dd>A Preamble, 395 articles, 22 parts and 8 schedules. Today it is commonly cited as about 448 articles, 25 parts and 12 schedules. Verify the current count, because amendments keep changing it.</dd>
+<dt>Other members to know</dt><dd>K.M. Munshi, Alladi Krishnaswamy Ayyar, N. Gopalaswamy Ayyangar, N. Madhava Rau (Drafting Committee), and Sardar Patel, who chaired the Advisory Committee on Fundamental Rights and Minorities.</dd>
+<dt>Assembly symbol</dt><dd>The elephant.</dd>
+</dl>
+
+<h3>2. Where the provisions came from</h3>
+<p>Ambedkar said the Constitution was made after "ransacking all the known Constitutions of the world". The <b>Government of India Act, 1935</b> supplied the largest share of its structure.</p>
+<div class="src">
+<div>GoI Act 1935</div><div>Federal scheme, office of Governor, judiciary, Public Service Commissions, emergency provisions, administrative details</div>
+<div>Britain</div><div>Parliamentary government, rule of law, single citizenship, cabinet system, bicameralism, prerogative writs, legislative procedure</div>
+<div>USA</div><div>Fundamental Rights, judicial review, independent judiciary, impeachment of the President, removal of judges, post of Vice-President</div>
+<div>Ireland</div><div>Directive Principles of State Policy, nomination of members to the Rajya Sabha, method of electing the President</div>
+<div>Canada</div><div>Federation with a strong Centre, residuary powers with the Centre, Governors appointed by the Centre, advisory jurisdiction of the Supreme Court</div>
+<div>Australia</div><div>Concurrent List, freedom of trade and commerce, joint sitting of Parliament</div>
+<div>USSR</div><div>Fundamental Duties, ideals of social, economic and political justice in the Preamble</div>
+<div>France</div><div>Republic, and liberty, equality and fraternity</div>
+<div>Weimar Germany</div><div>Suspension of Fundamental Rights during an emergency</div>
+<div>South Africa</div><div>Procedure for amending the Constitution, election of Rajya Sabha members</div>
+<div>Japan</div><div>"Procedure established by law" (Art. 21)</div>
+</div>
+<p class="mute" style="font-size:14px">Memory hook: <b>D</b>irective Principles from <b>D</b>ublin (Ireland); <b>C</b>oncurrent List from <b>C</b>anberra (Australia), not Canada.</p>
+
+<h3>3. The Preamble, word by word</h3>
+<blockquote>WE, THE PEOPLE OF INDIA, having solemnly resolved to constitute India into a <b>SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC</b> and to secure to all its citizens:<br>
+<b>JUSTICE</b>, social, economic and political;<br>
+<b>LIBERTY</b> of thought, expression, belief, faith and worship;<br>
+<b>EQUALITY</b> of status and of opportunity;<br>
+and to promote among them all <b>FRATERNITY</b> assuring the dignity of the individual and the unity and integrity of the Nation;<br>
+IN OUR CONSTITUENT ASSEMBLY this twenty-sixth day of November, 1949, do HEREBY ADOPT, ENACT AND GIVE TO OURSELVES THIS CONSTITUTION.</blockquote>
+<div class="grid2">
+<dl>
+<dt>Sovereign</dt><dd>India is independent internally and externally and answers to no outside authority. Commonwealth membership does not affect this.</dd>
+<dt>Socialist</dt><dd>Democratic socialism: a mixed economy that aims to end inequality of income and status. Added in 1976.</dd>
+<dt>Secular</dt><dd>The State has no religion of its own and treats all religions equally ("positive" secularism). Added in 1976.</dd>
+<dt>Democratic</dt><dd>Power comes from the people through representative, parliamentary democracy. It covers political, social and economic democracy.</dd>
+<dt>Republic</dt><dd>The head of state (the President) is elected for a fixed term, not hereditary.</dd>
+</dl>
+<dl>
+<dt>Justice</dt><dd>Social, economic and political. The idea comes from the Russian Revolution.</dd>
+<dt>Liberty</dt><dd>Of thought, expression, belief, faith and worship. Liberty is not licence and has reasonable limits.</dd>
+<dt>Equality</dt><dd>Of status and of opportunity. No special privileges and no discrimination.</dd>
+<dt>Fraternity</dt><dd>A sense of brotherhood that assures (a) the dignity of the individual and (b) the unity and integrity of the Nation.</dd>
+<dt>Source of authority</dt><dd>"We, the people of India": the people, not Parliament or the British Crown.</dd>
+<dt>Date in the Preamble</dt><dd>26 November 1949, the date of adoption.</dd>
+</dl>
+</div>
+
+<h3>4. The 42nd Amendment and the Preamble cases</h3>
+<p>The <b>42nd Amendment Act, 1976</b> (Indira Gandhi's government, during the Emergency) added <b>Socialist</b>, <b>Secular</b> and <b>Integrity</b>, changing "unity of the Nation" to "unity and integrity of the Nation". It is the only amendment to the Preamble so far. It is often called the "mini-Constitution".</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Case</th><th>Year</th><th>What it held</th></tr></thead><tbody>
+<tr><td>In re Berubari Union</td><td>1960</td><td>The Preamble is <b>not</b> part of the Constitution, though it is the key to the makers' minds.</td></tr>
+<tr><td>Kesavananda Bharati v. State of Kerala</td><td>1973</td><td>The Preamble <b>is</b> part of the Constitution. It can be amended under Art. 368, but the <b>basic structure</b> cannot be destroyed. This was a 13-judge bench, decided 7–6.</td></tr>
+<tr><td>LIC of India v. Consumer Education &amp; Research Centre</td><td>1995</td><td>Reaffirmed that the Preamble is an integral part of the Constitution.</td></tr>
+<tr><td>Dr Balram Singh v. Union of India</td><td>2024</td><td>Dismissed challenges to adding "socialist" and "secular" in 1976 (verify the details before quoting them).</td></tr>
+</tbody></table></div>
+<p><b>Justiciability:</b> the Preamble is <b>not enforceable</b> in court. It neither gives power to the legislature nor limits it. Courts use it to interpret provisions that are ambiguous.</p>
+<p><b>Descriptions of the Preamble:</b> "identity card of the Constitution" (N.A. Palkhivala), "political horoscope" (K.M. Munshi), "soul of the Constitution" (Thakur Das Bhargava). Ernest Barker called it the "key-note" of the Constitution.</p>
+
+<h3>5. Salient features</h3>
+<div class="grid2">
+<ul>
+<li>Longest written constitution in the world</li>
+<li>Drawn from many sources</li>
+<li>Partly rigid and partly flexible to amend (Art. 368)</li>
+<li>Federal system with a unitary bias. Art. 1 calls India a "<b>Union of States</b>". K.C. Wheare called it "quasi-federal".</li>
+<li>Parliamentary form of government, as in Britain</li>
+<li>A balance between parliamentary sovereignty and judicial supremacy</li>
+<li>Integrated and independent judiciary</li></ul>
+<ul>
+<li>Fundamental Rights (Part III). Ambedkar called Art. 32 the "heart and soul".</li>
+<li>Directive Principles (Part IV) and Fundamental Duties (Part IV-A, added in 1976)</li>
+<li>Secular state</li>
+<li>Universal adult franchise. The 61st Amendment (1988) lowered the voting age from 21 to 18.</li>
+<li><b>Single citizenship</b> (the USA has dual citizenship)</li>
+<li>Independent bodies: Election Commission, CAG, UPSC</li>
+<li>Emergency provisions and three tiers of government (73rd and 74th Amendments)</li></ul>
+</div>
+
+<h3>Worked examples</h3>
+<div class="grid2">
+<div class="card"><b>Example 1: an amendment to the Preamble</b><p>Parliament passes an amendment adding "environmentally just" to the Preamble. Is it valid? <b>Yes, in principle.</b> Under Kesavananda the Preamble can be amended under Art. 368, and adding an ideal does not damage the basic structure. If an amendment removed "Democratic", it would almost certainly fail, because democracy is part of the basic structure.</p></div>
+<div class="card"><b>Example 2: a petition based only on the Preamble</b><p>A citizen challenges a tax law only because it is "against socialism" in the Preamble. No Fundamental Right is involved. Result: <b>the court will not strike down the law on the Preamble alone</b>, because the Preamble is non-justiciable. It may still use the Preamble to read an ambiguous provision.</p></div>
+<div class="card"><b>Example 3: a date trap</b><p>"The Constitution was enacted on 26 January 1950." <b>False.</b> It was adopted and enacted on 26 November 1949 and came into force (commencement) on 26 January 1950. Read the verb in the question carefully.</p></div>
+<div class="card"><b>Example 4: a source trap</b><p>"India's Concurrent List was taken from Canada." <b>False.</b> It came from Australia. Canada gave India a strong Centre and residuary powers with the Centre.</p></div>
+</div>
+
+<h3>15-minute revision activity</h3>
+<ol>
+<li>Cover the timeline above and write the 8 dates from memory.</li>
+<li>Write the Preamble from memory, then mark the three words added in 1976.</li>
+<li>Make a two-column card for Berubari (1960) and Kesavananda (1973), and add LIC (1995) under Kesavananda.</li>
+<li>Say the source of each feature aloud: DPSP, Fundamental Duties, Concurrent List, judicial review, rule of law.</li></ol>
+</div>
+</section>
+
+<section class="band" id="test">
+<div class="wrap">
+<h2>Day 1 test: 25 questions</h2>
+<p>Allow 30 minutes and don't open the answer key until you have submitted. The questions get harder towards the end, moving from facts to concepts, application and scenarios.</p>
+<form id="quiz"><ol class="q" id="qs"></ol>
+<div class="result"><button type="submit" class="pri">Submit and score</button><button type="button" id="reset">Clear answers</button><span class="score" id="score" aria-live="polite"></span><span id="weak" class="mute"></span></div>
+</form>
+</div>
+</section>
+
+<section class="band" id="key" style="background:var(--panel)">
+<div class="wrap">
+<h2>Answer key with explanations</h2>
+<p>Each group opens separately, so you can check one group of answers at a time.</p>
+<div id="keys"></div>
+</div>
+</section>
+
+<section class="band" id="tracker">
+<div class="wrap">
+<h2>Daily progress tracker</h2>
+<p>Record each day's score out of 25, or out of 50 or 120 on test days, along with your rating and weak areas. Your entries are saved to this page, so Claude can read them and adapt later days. Submitting the Day 1 test fills in its score automatically.</p>
+<p class="status" id="dbs">Connecting to saved progress…</p>
+<div class="facts" id="sum" style="border-color:var(--line);margin-top:0;padding-top:0;border:0"></div>
+<div class="scroll"><table class="stack trk" id="trk"><thead><tr><th>Day</th><th>Date</th><th>Topic</th><th>Score</th><th>Out of</th><th>Rating</th><th>Weak areas</th></tr></thead><tbody></tbody></table></div>
+</div>
+</section>
+
+<footer class="band"><div class="wrap">
+<p>What happens next: say <b>"Start Day 2"</b> to get Day 2 (Fundamental Rights I: Articles 12–18) and its 25-question test. Dates, article counts, case details and the exam pattern on this page should be checked against the latest official LAWCET notification and an up-to-date bare act.</p>
+</div></footer>
+
+<script>
+{
+const start=new Date(2026,11,18);
+const dayDate=n=>{const d=new Date(start);d.setDate(d.getDate()+n-1);return d};
+const fmt=d=>d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+const isWE=d=>d.getDay()===0||d.getDay()===6;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// [topic, objective, activities, revision]
+const L={
+1:["Making of the Constitution, Preamble & salient features","Recall Constituent Assembly facts, sources, Preamble ideals and the key cases","Notes, timeline, sources chart, 4 worked examples","Write the Preamble from memory; date flash-cards"],
+2:["Fundamental Rights I: Arts 12–18 (State, Art 13, equality)","Define 'State'; apply Arts 14–18 and reasonable classification","Bare-act reading; cases: Maneka, Indra Sawhney, E.P. Royappa","Chart of Arts 14–18 with one case each"],
+3:["Fundamental Rights II: Arts 19–22 (freedoms, life & liberty)","Apply the six freedoms and their restrictions; Art 21's expanded meaning","Notes; Puttaswamy, Maneka Gandhi; Art 20 & 22 safeguards","List 10 rights read into Art 21"],
+4:["Fundamental Rights III: Arts 23–35 and the five writs","Distinguish religious and cultural rights; match writs to situations","Writ scenarios; Art 32 vs Art 226","Writ matching drill"],
+5:["Directive Principles & Fundamental Duties","Classify DPSPs; relate DPSP to FR conflicts; list the 11 duties","Notes; Champakam, Minerva Mills; 42nd & 86th Amendments","Gandhian, socialist and liberal DPSP sort"],
+6:["Mental ability I: series, analogies, coding-decoding","Solve number and letter series and coding patterns quickly","20 timed practice items before the test","Pattern log of mistakes"],
+8:["Union Executive: President, Vice-President, PM & Council of Ministers","Explain election, powers, ordinances (Art 123) and impeachment","Notes; articles 52–78 map","Power table: President vs PM"],
+9:["Parliament: houses, sessions, bills, money bills","Trace a bill's passage; distinguish money and financial bills","Flow chart of legislative procedure","Arts 79–122 quick quiz"],
+10:["Judiciary: Supreme Court, High Courts, PIL","Recall SC jurisdictions, appointments, collegium, PIL basics","Notes; S.P. Gupta, NJAC case","Jurisdiction chart"],
+11:["Federalism, Centre–State relations, emergencies","Use the three lists; apply Arts 352, 356 and 360","Notes; S.R. Bommai","Emergency comparison table"],
+12:["Amendments (Art 368) & the basic structure","Classify amendment types; trace Shankari Prasad to Minerva Mills","Case timeline; landmark amendments list","Recite basic-structure elements"],
+13:["Mental ability II: blood relations & direction sense","Draw family trees and direction maps reliably","Diagram method practice","Redo wrong items"],
+15:["Legal maxims I (actus reus, ubi jus, volenti…)","Know 30 core maxims and apply them to facts","Maxim cards with example facts","Maxim flash-card drill"],
+16:["Legal maxims II & legal terms glossary","Know 30 more maxims and common legal terms (affidavit, bail, caveat…)","Glossary build","Self-test on 60 maxims"],
+17:["Law of Torts I: nature, negligence, vicarious liability","Apply duty, breach and damage; employer liability","Donoghue v Stevenson; principle-fact sets","3 principle-fact problems"],
+18:["Torts II: strict & absolute liability, defamation, nuisance, trespass, defences","Separate Rylands from M.C. Mehta; apply the defences","Notes; Oleum gas case","Defences flow chart"],
+19:["Contract I: offer, acceptance, consideration, capacity","Apply ICA 1872 sections 2–25 to facts","Carlill, Mohori Bibee, Lalman Shukla","Offer vs invitation-to-treat drill"],
+20:["Contract II: free consent, void and voidable, breach, remedies","Identify coercion, undue influence, fraud and mistake; damages","Hadley v Baxendale; quasi-contracts","Consent-vitiating factor chart"],
+22:["Criminal law I: BNS general principles & general exceptions","Apply mens rea, mistake, private defence, insanity, infancy","BNS–IPC section mapping (verify numbers)","Exceptions ladder"],
+23:["Criminal law II: offences against body & property","Separate culpable homicide from murder; theft, extortion, robbery, dacoity","Reg v Govinda; scenario sets","Ingredient checklist"],
+24:["Procedure & evidence basics: BNSS & BSA","Know FIR, arrest, bail, cognizable offences, burden of proof, confessions","Notes; new-law changes (zero FIR, e-FIR)","Old vs new law table"],
+25:["Legal reasoning technique: principle → facts → answer","Apply only the given principle, ignoring outside knowledge","40 principle-fact items with timing","Error categories log"],
+26:["Personal & family law basics","Know the Hindu Marriage Act, Special Marriage Act, succession and adoption basics","Notes; Shah Bano, Shayara Bano","Act-and-year list"],
+27:["Mental ability III: syllogisms, statements & assumptions","Use Venn diagrams; judge assumptions and conclusions","Timed sets","Venn redraw drill"],
+29:["Indian legal system, legal profession, legal aid & ADR","Know the Advocates Act, Bar Council, NALSA, Lok Adalat, arbitration","Notes; Art 39A","Institution-to-function match"],
+31:["Indian history I: ancient & medieval","Recall dynasties, rulers, art, religion and Telugu-region history","Timeline build","Dynasty quiz"],
+32:["Indian history II: modern India & freedom struggle","Sequence the movements, sessions, acts and leaders from 1857 to 1947","Timeline with acts (1909, 1919, 1935)","Year-to-event drill"],
+33:["Geography: India, AP and Telangana","Know rivers, soils, climate, parks and resources","Map practice","Blank-map test"],
+34:["Indian economy basics","Know the budget, RBI, GST, NITI Aayog, banking and inflation terms","Notes; terms glossary","20-term recall"],
+36:["General science & technology","Cover everyday physics, chemistry, biology, ISRO and IT basics","Fact sheets","Rapid-fire recall"],
+37:["International organisations & the UN","Know UN organs, ICJ, WTO, IMF, BRICS, SAARC: headquarters and heads (verify)","Organisation chart","HQ match drill"],
+38:["Static GK: books, awards, important days, firsts, sports","Memorise high-yield static facts","List making","Day-and-date quiz"],
+39:["Mental ability IV: percentages, ratio, averages, numbers","Solve arithmetic items within 60 seconds each","Shortcut practice","Speed set"],
+40:["Mental ability V: puzzles, seating, clocks & calendars","Solve arrangement puzzles systematically","Grid method","Redo puzzles"],
+41:["Human rights & international law basics","Know the UDHR, PHRA 1993, NHRC, treaties and the ICJ","Notes","Articles-of-UDHR recall"],
+43:["Current affairs: national (first half of the period)","Track major national events, schemes and legislation","Newspaper & monthly compilation (verify cut-off)","One-line summaries"],
+44:["Current affairs: national (second half of the period)","Track recent national developments","Compilation reading","One-line summaries"],
+45:["Current affairs: international","Know summits, conflicts, treaties and India's foreign relations","Compilation reading","Map the events"],
+46:["Current affairs: economy & government schemes","Know budget figures, schemes, indices and rankings (verify)","Budget highlights","Scheme-to-ministry match"],
+47:["Current affairs: legal: recent judgments & new laws","Know recent Supreme Court rulings and new Acts","Case digest","Case-to-holding drill"],
+48:["Current affairs: sports, awards, appointments, science","Know the latest winners, appointments and missions","Compilation reading","Rapid-fire recall"],
+50:["Environmental & cyber law","Know the EP Act 1986, NGT, IT Act 2000, DPDP Act 2023","Notes; M.C. Mehta cases","Act-and-year card"],
+51:["Consumer protection, RTI & labour codes","Know the CPA 2019 forums, RTI timelines and the four labour codes","Notes","Timeline table"],
+52:["Company law & intellectual property basics","Separate patent, copyright, trademark and GI; company types","Notes","IP comparison chart"],
+53:["Administrative law & local self-government","Know natural justice, delegated legislation and the 73rd & 74th Amendments","Notes; A.K. Kraipak","Panchayat tier chart"],
+54:["Constitutional & statutory bodies","Know ECI, CAG, UPSC, Finance Commission, Attorney-General, NHRC","Article-to-body chart","Article recall"],
+55:["Reading comprehension & legal passages","Read long legal passages at speed and answer inference questions","4 timed passages","Vocabulary log"],
+57:["Legal reasoning: advanced mixed sets","Handle multi-principle and exception-based problems","50 mixed items","Error analysis"],
+58:["Mental ability: mixed timed practice","Build speed across all reasoning types","Timed 30-item set","Weakest-type redo"],
+59:["AP-specific GK & AP Reorganisation Act 2014","Know AP's districts, capital question, schemes and the 2014 Act","Notes (verify current facts)","Fact sheet recall"]
+};
+const R={61:"Revision: Fundamental Rights, DPSP & Duties (Days 2–5)",62:"Revision: Union, Parliament, judiciary, federalism (Days 8–12)",64:"Revision: legal maxims & torts (Days 15–18)",65:"Revision: contracts & criminal law (Days 19–24)",66:"Weak-area clinic 1 + mixed legal reasoning",67:"Revision: history, geography, economy, science, static GK",68:"Current affairs consolidation (all six days)",69:"Mental ability: full mixed timed set",71:"Legal reasoning: 3 timed principle-fact sets",72:"Revision: special laws & bodies (Days 50–54, 59)",73:"Current affairs: the latest month",74:"Weak-area clinic 2: your three weakest topics"};
+const rows=[];
+for(let n=1;n<=90;n++){
+ const d=dayDate(n),h=isWE(d)?'4 h':'2 h';let r;
+ if(n===30) r={c:'ms',t:'Monthly exam <span class="tag">Milestone</span>',o:'Test retention of Days 1–29',a:'120 questions, 90 minutes, then a 60-minute review',v:'Rank all topics Strong / Needs Revision / Weak',q:'120-question exam on Days 1–29',h};
+ else if(n===60) r={c:'ms',t:'Cumulative exam <span class="tag">Milestone</span>',o:'Test the whole syllabus learnt so far',a:'120 questions, 90 minutes, then a review',v:'Build the weak-area list for Days 61–75',q:'120-question exam on Days 1–59',h};
+ else if(n===75) r={c:'ms',t:'Comprehensive revision exam <span class="tag">Milestone</span>',o:'Confirm readiness for the mock phase',a:'120 questions, 90 minutes, full analysis',v:'Update weak-area list',q:'120-question full-syllabus exam',h};
+ else if(n===90) r={c:'ms',t:'Final readiness assessment & exam strategy <span class="tag">Final</span>',o:'Lock in the exam-day plan and confidence',a:'60-question readiness check; time-split plan; documents & centre checklist',v:'One-page sheet: maxims, articles, dates',q:'60-question readiness check',h};
+ else if(n>=76){const m=n-75;r={c:n%7===0?'wk':'',t:'Timed mock exam '+m+(n%7===0?' + weekly review <span class="tag">Week '+n/7+'</span>':'')+(n===89?' (light, final)':''),o:'Build exam speed and accuracy at the real pace',a:'Full 120-question mock in 90 minutes, then error analysis',v:'Revise the topics behind every wrong answer',q:'120-question mock '+m,h:isWE(d)?'4 h':'2.5 h'}}
+ else if(n%7===0){const w=n/7,from=n-6;r={c:'wk',t:'Weekly review '+w+' <span class="tag">Week '+w+'</span>',o:'Consolidate Days '+from+'–'+(n-1),a:'Weekly revision summary, then a cumulative test',v:'Sort topics into Strong / Needs Revision / Weak',q:'50-question cumulative test on Days '+from+'–'+(n-1),h}}
+ else if(R[n]) r={c:'',t:R[n],o:'Close gaps found in the Day 60 exam',a:'Reread short notes, then a mixed question set',v:'Redo previously wrong questions',q:'25 mixed questions on this block',h};
+ else {const x=L[n];r={c:'',t:x[0],o:x[1],a:x[2],v:x[3],q:'25 questions on this topic',h}}
+ r.n=n;r.d=d;r.p=n<=60?'1':n<=75?'2':'3';rows.push(r);
+}
+const tb=document.querySelector('#tt tbody');
+tb.innerHTML=rows.map(r=>`<tr class="${r.c}${r.n===1?' today':''}" data-p="${r.p}"><td><b>${r.n}</b><br><span class="mute">${fmt(r.d)}</span></td><td>${r.t}</td><td>${r.o}</td><td>${r.a}</td><td>${r.v}</td><td>${r.q}</td><td>${r.h}</td></tr>`).join('');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+ tb.querySelectorAll('tr').forEach(t=>t.hidden=!(b.dataset.f==='all'||t.dataset.p===b.dataset.f));
+}));
+
+// questions: [text, kind, [A,B,C,D], answer index, explanation, area]
+const Q=[
+["The Constituent Assembly of India was set up under which plan or proposal?","Factual",["Cripps Mission, 1942","Cabinet Mission Plan, 1946","Mountbatten Plan, 1947","August Offer, 1940"],1,"The Cabinet Mission Plan (May 1946) set up the Constituent Assembly. The Cripps Mission had proposed one in 1942, but its proposals were rejected.","Constituent Assembly"],
+["When did the Constituent Assembly hold its first meeting?","Factual",["26 November 1949","15 August 1947","13 December 1946","9 December 1946"],3,"It first met on 9 December 1946. 13 December 1946 is when Nehru moved the Objectives Resolution, a common distractor.","Key dates"],
+["Who presided over the first meeting of the Constituent Assembly as temporary president?","Factual",["Dr Rajendra Prasad","Jawaharlal Nehru","Dr Sachchidananda Sinha","H.C. Mukherjee"],2,"Dr Sachchidananda Sinha, the oldest member, was temporary president. Dr Rajendra Prasad was elected permanent president on 11 December 1946.","Constituent Assembly"],
+["Who chaired the Drafting Committee of the Constitution?","Factual",["Dr B.R. Ambedkar","K.M. Munshi","Alladi Krishnaswamy Ayyar","Sir B.N. Rau"],0,"Dr B.R. Ambedkar chaired the 7-member Drafting Committee set up on 29 August 1947. Munshi and Ayyar were members, and B.N. Rau was the Constitutional Adviser.","Constituent Assembly"],
+["Who was the Constitutional Adviser to the Constituent Assembly and prepared its first draft?","Factual",["Sir B.N. Rau","N. Gopalaswamy Ayyangar","T.T. Krishnamachari","H.V. Kamath"],0,"Sir Benegal Narsing Rau was the Constitutional Adviser and prepared the first draft, which the Drafting Committee then examined.","Constituent Assembly"],
+["The Objectives Resolution was moved by ____ on ____.","Factual",["B.R. Ambedkar, 29 August 1947","Rajendra Prasad, 11 December 1946","Jawaharlal Nehru, 13 December 1946","Jawaharlal Nehru, 22 January 1947"],2,"Nehru moved it on 13 December 1946. It was adopted on 22 January 1947, which is the trap in option D. Its ideas became the Preamble.","Key dates"],
+["The Constitution was adopted, and came into force, on which dates?","Factual",["26 January 1949 and 26 January 1950","15 August 1947 and 26 November 1949","26 November 1949 and 26 January 1950","26 November 1949 and 15 August 1950"],2,"It was adopted, enacted and given to themselves on 26 November 1949 (the date in the Preamble) and came into force on 26 January 1950.","Key dates"],
+["The original Constitution of 1949–50 contained:","Factual",["395 articles, 22 parts, 8 schedules","448 articles, 25 parts, 12 schedules","395 articles, 25 parts, 12 schedules","390 articles, 22 parts, 9 schedules"],0,"The original text had 395 articles in 22 parts and 8 schedules. Option B is roughly today's commonly cited count.","Key dates"],
+["Which words were inserted into the Preamble by the 42nd Amendment Act, 1976?","Factual",["Sovereign, Socialist, Secular","Socialist, Secular, Integrity","Secular, Democratic, Unity","Socialist, Republic, Integrity"],1,"It added 'Socialist', 'Secular' and 'Integrity' ('unity of the Nation' became 'unity and integrity of the Nation'). 'Sovereign', 'Democratic', 'Republic' and 'Unity' were there from 1949.","Preamble"],
+["Which feature of the Indian Constitution was borrowed from the Irish Constitution?","Conceptual",["Fundamental Rights","Concurrent List","Fundamental Duties","Directive Principles of State Policy"],3,"The DPSPs come from Ireland. Fundamental Rights come from the USA, the Concurrent List from Australia and Fundamental Duties from the USSR.","Sources"],
+["Which pair of feature and source is correctly matched?","Conceptual",["Judicial review – Britain","Procedure established by law – Japan","Residuary powers with the Centre – USA","Concurrent List – Canada"],1,"'Procedure established by law' in Art. 21 comes from Japan. Judicial review comes from the USA, residuary powers with the Centre from Canada and the Concurrent List from Australia.","Sources"],
+["Which single source supplied the largest share of the Constitution's structure and administrative detail?","Conceptual",["The US Constitution","The British constitutional system","The Irish Constitution","The Government of India Act, 1935"],3,"The GoI Act 1935 supplied the federal scheme, the Governor's office, the judiciary, PSCs, emergency provisions and much administrative detail.","Sources"],
+["What did the Supreme Court hold about the Preamble in In re Berubari Union (1960)?","Conceptual",["The Preamble is not a part of the Constitution","The Preamble is part of the Constitution and can be amended","Parliament cannot amend Fundamental Rights","The basic structure doctrine applies to the Preamble"],0,"Berubari held that the Preamble is not part of the Constitution, though it is the key to the makers' intentions. Kesavananda (1973) overruled this.","Preamble cases"],
+["Which statement best describes the ruling in Kesavananda Bharati v. State of Kerala (1973) on the Preamble?","Conceptual",["The Preamble is not part of the Constitution","The Preamble is directly enforceable in courts","The Preamble is part of the Constitution and amendable under Art. 368, but its basic structure cannot be destroyed","The Preamble can never be amended"],2,"The 13-judge bench held that the Preamble is part of the Constitution. It can be amended, but not in a way that destroys the basic structure. LIC (1995) reaffirmed that it is an integral part.","Preamble cases"],
+["What is the legal status of the Preamble?","Conceptual",["It is justiciable and enforceable in a court of law","It is non-justiciable, but courts use it to interpret ambiguous provisions","It is an independent source of power for the legislature","It acts as a prohibition on the powers of the legislature"],1,"The Preamble cannot be enforced in court and neither grants nor limits legislative power. It is used as an aid to interpretation.","Preamble cases"],
+["According to the Preamble, where does the Constitution derive its authority from?","Conceptual",["The President of India","Parliament","The British Parliament through the Indian Independence Act","The people of India"],3,"'We, the people of India… do hereby adopt, enact and give to ourselves this Constitution.' Sovereignty rests with the people.","Preamble"],
+["In the Preamble, the 'dignity of the individual' and the 'unity and integrity of the Nation' are assured under which ideal?","Conceptual",["Fraternity","Liberty","Equality","Justice"],0,"The Preamble promotes 'Fraternity assuring the dignity of the individual and the unity and integrity of the Nation'.","Preamble"],
+["The ideal of social, economic and political justice in the Preamble was taken from:","Factual",["The French Revolution","The US Constitution","The Russian Revolution","The Irish Constitution"],2,"Justice in its social, economic and political forms comes from the Russian Revolution of 1917. Liberty, equality and fraternity come from the French Revolution.","Sources"],
+["Who described the Preamble as the 'identity card of the Constitution'?","Factual",["K.M. Munshi","Thakur Das Bhargava","Ernest Barker","N.A. Palkhivala"],3,"N.A. Palkhivala called it the identity card. K.M. Munshi called it the 'political horoscope', Thakur Das Bhargava the 'soul', and Ernest Barker the 'key-note'.","Preamble"],
+["Article 1 of the Constitution describes India as:","Conceptual",["A Federation of States","A Union of States","A Confederation of States","A Commonwealth of States"],1,"Art. 1: 'India, that is Bharat, shall be a Union of States.' Ambedkar explained that the federation is not the result of an agreement among states and that no state has the right to secede.","Salient features"],
+["Which word in the Preamble means that the head of state is elected and not hereditary?","Application",["Republic","Democratic","Sovereign","Secular"],0,"'Republic' means an elected head of state (the President) for a fixed term. Britain, for example, is a democracy but not a republic, because its monarch is hereditary.","Preamble"],
+["Scenario: A citizen files a writ asking the court to strike down a tax law only because it 'violates socialism' in the Preamble. No Fundamental Right is involved. What is the most likely outcome?","Scenario",["The law is struck down because the Preamble is enforceable","The court must refer the matter to the President","The court will not strike down the law on the Preamble alone, though it may use the Preamble to interpret ambiguous provisions","Parliament must automatically repeal the law"],2,"The Preamble is non-justiciable, so it cannot be the sole ground for invalidating a law. It is used as an aid to interpretation.","Applying the cases"],
+["Scenario: Parliament passes a constitutional amendment that deletes 'Democratic' from the Preamble. Applying Kesavananda Bharati, the amendment would most likely be:","Scenario",["Valid, because Parliament's power under Art. 368 is unlimited","Valid, if ratified by half the State legislatures","Invalid, because the Preamble can never be amended","Invalid, because democracy is part of the basic structure"],3,"The Preamble can be amended (so C is wrong), but not in a way that destroys the basic structure. Democracy is a recognised basic feature. Ratification by the States cannot save an amendment that destroys the basic structure.","Applying the cases"],
+["Which constitutional amendment lowered the voting age from 21 to 18 years?","Factual",["42nd Amendment","61st Amendment","44th Amendment","73rd Amendment"],1,"The 61st Amendment Act, 1988 (in force from 1989) amended Art. 326. The 42nd changed the Preamble, the 44th restored civil liberties after the Emergency, and the 73rd created Panchayati Raj.","Salient features"],
+["Scenario: A student lists features of the Indian Constitution. Which one is NOT correct?","Scenario",["Single citizenship","Parliamentary form of government","Dual citizenship, as in the USA","Integrated and independent judiciary"],2,"India has single citizenship (from Britain). The USA has dual citizenship, national and state, which India did not adopt. The other three are genuine features.","Salient features"]
+];
+const LET='ABCD';
+document.getElementById('qs').innerHTML=Q.map((q,i)=>`<li><p>${q[0]}<span class="kind">${q[1]}</span></p><div class="opts">${q[2].map((o,j)=>`<label id="l${i}_${j}"><input type="radio" name="q${i}" id="q${i}_${j}" value="${j}"><span><b>${LET[j]}.</b> ${o}</span></label>`).join('')}</div></li>`).join('');
+const groups=[[0,5],[5,10],[10,15],[15,20],[20,25]];
+document.getElementById('keys').innerHTML=groups.map(([a,b])=>`<details><summary>Questions ${a+1}–${b}</summary><div class="key">${Q.slice(a,b).map((q,k)=>`<p><b>Q${a+k+1}: <b class="a">${LET[q[3]]}</b></b> (${q[2][q[3]]}). ${q[4]}</p>`).join('')}</div></details>`).join('');
+
+let onScore=null;
+const form=document.getElementById('quiz');
+form.addEventListener('submit',e=>{
+ e.preventDefault();let s=0;const miss={};
+ Q.forEach((q,i)=>{const sel=form.querySelector(`input[name=q${i}]:checked`);const v=sel?+sel.value:-1;
+  q[2].forEach((_,j)=>{const l=document.getElementById(`l${i}_${j}`);l.classList.toggle('right',j===q[3]);l.classList.toggle('wrong',j===v&&v!==q[3])});
+  if(v===q[3])s++;else miss[q[5]]=(miss[q[5]]||0)+1});
+ const pct=Math.round(s/25*100),band=pct>=80?'Strong':pct>=60?'Needs Revision':'Weak';
+ document.getElementById('score').textContent=`${s}/25 · ${band}`;
+ const w=Object.entries(miss).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+ document.getElementById('weak').textContent=w.length?'Revise: '+w.join(', '):'No weak areas today';
+ onScore&&onScore(s,band,w.slice(0,3).join(', '));
+});
+document.getElementById('reset').addEventListener('click',()=>{form.reset();form.querySelectorAll('label').forEach(l=>l.classList.remove('right','wrong'));document.getElementById('score').textContent='';document.getElementById('weak').textContent=''});
+
+// tracker
+const trk=document.querySelector('#trk tbody'),st=document.getElementById('dbs');
+const outOf=r=>(r.c==='ms'||r.n>=76)?(r.n===90?60:120):r.c==='wk'?50:25;
+const plain=t=>t.replace(/<[^>]+>/g,'').trim();
+trk.innerHTML=rows.map(r=>`<tr data-n="${r.n}"><td><b>${r.n}</b></td><td>${fmt(r.d)}</td><td>${esc(plain(r.t))}</td><td><input type="number" inputmode="numeric" min="0" max="${outOf(r)}" id="s${r.n}" aria-label="Score day ${r.n}"></td><td>${outOf(r)}</td><td><select id="r${r.n}" aria-label="Rating day ${r.n}"><option value=""></option><option>Strong</option><option>Needs Revision</option><option>Weak</option></select></td><td><input type="text" id="w${r.n}" aria-label="Weak areas day ${r.n}" placeholder="e.g. key dates"></td></tr>`).join('');
+const data={};
+const sum=()=>{const done=Object.values(data).filter(d=>d.score!==''&&d.score!=null);const tot=done.reduce((a,d)=>a+(+d.score/(+d.outOf||25)),0);
+ document.getElementById('sum').innerHTML=`<div style="color:var(--mute)"><strong style="color:var(--ink)">${done.length}/90</strong>days logged</div><div style="color:var(--mute)"><strong style="color:var(--ink)">${done.length?Math.round(tot/done.length*100)+'%':'–'}</strong>average score</div><div style="color:var(--mute)"><strong style="color:var(--acc)">${Object.values(data).filter(d=>d.rating==='Weak').length}</strong>days rated Weak</div>`};
+const fill=(n,d)=>{for(const [k,f] of [['s','score'],['r','rating'],['w','weak']]){const el=document.getElementById(k+n);if(el&&document.activeElement!==el)el.value=d[f]??''}};
+sum();
+(async()=>{
+ const t=setTimeout(()=>{st.textContent='Saved progress is taking a while to load. You can still take the test; sign in to claude.ai to save.'},10000);
+ let db=null;try{db=await claude.use('db')}catch(e){}
+ if(!db){clearTimeout(t);st.textContent='Saving is unavailable in this view (sign in to claude.ai to save). The test still works.';trk.querySelectorAll('input,select').forEach(x=>x.disabled=true);return}
+ const col=db.collection('progress');let loaded=false;
+ col.onSnapshot(s=>{clearTimeout(t);loaded=true;st.textContent='Progress is saved and syncs across your devices.';
+  s.docs.forEach(d=>{const v=d.data();if(v&&v.day){data[v.day]=v;fill(v.day,v)}});sum()},
+  e=>{clearTimeout(t);st.textContent='Could not load saved progress ('+(e&&e.code||'error')+'). Reload to try again.'});
+ const save=async n=>{if(!loaded)return;const r=rows[n-1];const v={day:n,date:r.d.getFullYear()+'-'+String(r.d.getMonth()+1).padStart(2,'0')+'-'+String(r.d.getDate()).padStart(2,'0'),topic:plain(r.t),score:document.getElementById('s'+n).value,outOf:outOf(r),rating:document.getElementById('r'+n).value,weak:document.getElementById('w'+n).value,updated:new Date().toISOString()};
+  data[n]=v;sum();try{await col.doc('d'+n).set(v);st.textContent='Saved Day '+n+'.'}catch(e){st.textContent='Day '+n+' was not saved ('+(e&&e.code||'error')+').'}};
+ trk.addEventListener('change',e=>{const tr=e.target.closest('tr');if(tr)save(+tr.dataset.n)});
+ onScore=(s,band,w)=>{document.getElementById('s1').value=s;document.getElementById('r1').value=band;document.getElementById('w1').value=w;save(1)};
+})();
+}
+</script>
