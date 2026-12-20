@@ -123,7 +123,6 @@ By the end of today you should be able to:
   - "**Key-note** to the Constitution" → **Sir Ernest Barker**
   - "**Identity card** of the Constitution" → **N.A. Palkhivala**
   - "**Soul** of the Constitution" → **Thakurdas Bhargava** (also used by Justice Hidayatullah)
-  - "**Keynote**/**jewel**" → Pandit Thakur Das Bhargava (some texts)
 - **Note:** The Preamble was **enacted after** the rest of the Constitution, so that it would match the final text.
 
 ---
