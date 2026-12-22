@@ -130,6 +130,7 @@ Qualifying mark in recent notifications: 35% (42/120) for general category; no m
 - `DAY_01.md`: Day 1 notes, worked examples, revision activity, 25-question test and separate answer key
 - `DAY_02.md`: Day 2 notes (salient features and sources; Union and its Territory; Citizenship), 25-question test and answer key
 - `DAY_03.md`: Day 3 notes (Fundamental Rights I, Art. 12–18), 25-question test and answer key
+- `DAY_04.md`: Day 4 notes (Fundamental Rights II, Art. 19–22), 25-question test and answer key
 - `PROGRESS_TRACKER.md`: daily, weekly and milestone tracker, plus an error log
 
 ⚠ **Verify against the official notification:** the exam pattern, qualifying marks, eligibility and exam date change every year. Check the official AP LAWCET (APSCHE) or TS LAWCET (TGCHE) notification. Current-affairs days (48, 50–54) must be studied from an up-to-date monthly digest.
