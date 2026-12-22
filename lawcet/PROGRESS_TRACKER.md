@@ -2,7 +2,7 @@
 
 **How to use:** after each day, fill in your score (out of 25, or the test's total), the topics you got wrong, and a category: **Strong** (≥88%), **Needs Revision** (68–87%) or **Weak** (<68%). Bring every Weak topic into the next weekly review.
 
-**Status:** Day 1 material delivered on 20 Dec 2026. Next: Day 2, sent when you say "Start Day 2".
+**Status:** Day 1 delivered on 20 Dec 2026. Day 2 delivered on 22 Dec 2026 (one day behind the planned dates). Next: Day 3, sent when you say "Start Day 3".
 
 | Day | Date | Topic (short) | Score | % | Category | Weak areas / mistakes | Time spent | Done ✔ |
 |---|---|---|---|---|---|---|---|---|
