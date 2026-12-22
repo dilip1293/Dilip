@@ -1,0 +1,11 @@
+{
+  "exam": "AP/TS LAWCET (3-year LL.B.)",
+  "level": "Beginner",
+  "weekday_hours": 2,
+  "weekend_hours": 4,
+  "target_exam_date": null,
+  "plan_start": "2026-12-22",
+  "last_delivered_day": 1,
+  "next_day": 2,
+  "advance_rule": "Each daily routine firing delivers next_day, or you can type 'Start Day N' in the session"
+}
