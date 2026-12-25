@@ -53,7 +53,7 @@ By the end of today you should be able to:
 ### 4. Key people & committees
 - **Constitutional Adviser:** Sir **B.N. Rau** (prepared the first draft).
 - **Drafting Committee (7 members):** Dr. B.R. Ambedkar (Chairman), N. Gopalaswamy Ayyangar, Alladi Krishnaswamy Ayyar, Dr. K.M. Munshi, Syed Mohammad Saadulla, N. Madhava Rau (replaced B.L. Mitter), T.T. Krishnamachari (replaced D.P. Khaitan, who died in 1948).
-- **Major committees:** Union Powers, Union Constitution & States committees – **Nehru**; Rules of Procedure, Steering, Provincial Constitution (Sardar Patel chaired Provincial Constitution) – **Rajendra Prasad** chaired Rules of Procedure & Steering; Advisory Committee on Fundamental Rights, Minorities etc. – **Sardar Patel**.
+- **Major committees:** Union Powers, Union Constitution & States Committees – **Nehru**; Rules of Procedure & Steering Committees – **Rajendra Prasad**; Provincial Constitution Committee and Advisory Committee on Fundamental Rights, Minorities etc. – **Sardar Patel**.
 - **Symbol** of the Assembly: the **elephant**.
 - The original hand-written copy was calligraphed by **Prem Behari Narain Raizada**; artwork by **Nandalal Bose** and his team (Preamble page decorated by **Beohar Rammanohar Sinha**).
 - Ambedkar is called the **"Father / Chief Architect of the Indian Constitution."**
@@ -99,7 +99,6 @@ By the end of today you should be able to:
 | K.M. Munshi | "Political horoscope" of the Constitution |
 | Ernest Barker | "Key-note" to the Constitution |
 | N.A. Palkhivala | "Identity card of the Constitution" |
-| Pandit Thakur Das Bhargava / M. Hidayatullah | "Soul" / most precious part |
 
 **Landmark cases on the Preamble**
 | Case | Year | Held |
