@@ -2,7 +2,7 @@
 
 **How to use:** after each day, fill in your score (out of 25, or the test's total), the topics you got wrong, and a category: **Strong** (≥88%), **Needs Revision** (68–87%) or **Weak** (<68%). Bring every Weak topic into the next weekly review.
 
-**Status:** Day 1 delivered on 20 Dec 2026. Days 2–4 delivered on 22 Dec 2026. Day 5 delivered on 29 Dec 2026. Next: Day 6, sent when you say "Start Day 6".
+**Status:** Day 1 delivered on 20 Dec 2026. Days 2–4 delivered on 22 Dec 2026. Day 5 delivered on 29 Dec 2026. Day 6 prepared by the daily alarm on 30 Dec 2026 (see DAY_06.md). Next: Day 7 Week 1 Review, sent when you say "Start Day 7".
 
 | Day | Date | Topic (short) | Score | % | Category | Weak areas / mistakes | Time spent | Done ✔ |
 |---|---|---|---|---|---|---|---|---|
